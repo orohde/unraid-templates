@@ -1,0 +1,44 @@
+<?xml version="1.0"?>
+<Container version="2">
+  <Name>Funk</Name>
+  <Repository>ghcr.io/orohde/funk:latest</Repository>
+  <Registry>https://github.com/orohde/Funk/pkgs/container/funk</Registry>
+  <Network>bridge</Network>
+  <MyIP/>
+  <Shell>sh</Shell>
+  <Privileged>false</Privileged>
+  <Support>https://github.com/orohde/Funk/issues</Support>
+  <Project>https://github.com/orohde/Funk</Project>
+  <Overview>Funk! listens to your MQTT brokers around the clock, keeps what they say and shows it as a topic tree, as devices and as a live log you can rewind. Devices are recognised from Zigbee2MQTT, Frigate and Tasmota; a watch reports what is offline, low on battery or unusually silent, optionally through ntfy. Several brokers at once with rights per person (none, read, read and send), sending with templates, clearing retained messages, charts for every number, optional AI questions, a REST API and an MCP endpoint. Available in English, German, French and Italian.&#xD;
+&#xD;
+First start: open the web UI; the first visit (from your home network) creates the administrator account. Then add your broker under Settings → Broker – a broker user of its own for Funk! is cleanest, it needs to read # and, if you want to send, to write. Alternatively set MQTT URL below; it is taken over once while there is no broker yet.&#xD;
+&#xD;
+The app runs as nobody:users (PUID 99, PGID 100); its data folder is handed over to that user.</Overview>
+  <Category>HomeAutomation: Tools:Utilities</Category>
+  <WebUI>http://[IP]:[PORT:8000]/</WebUI>
+  <TemplateURL>https://raw.githubusercontent.com/orohde/unraid-templates/main/templates/funk.xml</TemplateURL>
+  <Icon>https://raw.githubusercontent.com/orohde/unraid-templates/main/icons/funk.png</Icon>
+  <ExtraParams/>
+  <PostArgs/>
+  <CPUset/>
+  <DateInstalled/>
+  <DonateText/>
+  <DonateLink/>
+  <Requires/>
+  <TailscaleEnabled>false</TailscaleEnabled>
+  <TailscaleHostname>funk</TailscaleHostname>
+  <TailscaleIsExitNode>false</TailscaleIsExitNode>
+  <TailscaleSSH>false</TailscaleSSH>
+  <TailscaleUserspaceNetworking>true</TailscaleUserspaceNetworking>
+  <TailscaleLANAccess>false</TailscaleLANAccess>
+  <TailscaleServe>serve</TailscaleServe>
+  <TailscaleServePort>8000</TailscaleServePort>
+  <TailscaleWebUI>https://[hostname][magicdns]/</TailscaleWebUI>
+  <Config Name="WebUI port" Target="8000" Default="8500" Mode="tcp" Description="Host port for the web interface. The container listens on 8000." Type="Port" Display="always" Required="true" Mask="false">8500</Config>
+  <Config Name="Data" Target="/data" Default="/mnt/user/appdata/funk" Mode="rw" Description="Stored messages (one SQLite file per day), number history, last state of every topic, brokers, accounts and settings. Include it in your backup." Type="Path" Display="always" Required="true" Mask="false">/mnt/user/appdata/funk</Config>
+  <Config Name="TZ" Target="TZ" Default="Europe/Berlin" Mode="" Description="Time zone." Type="Variable" Display="always" Required="false" Mask="false">Europe/Berlin</Config>
+  <Config Name="MQTT URL" Target="FUNK_MQTT_URL" Default="" Mode="" Description="Optional: a first broker, e.g. mqtt://user:password@192.168.1.10:1883. Taken over once while there is no broker; after that use Settings → Broker." Type="Variable" Display="always" Required="false" Mask="true"></Config>
+  <Config Name="PUID" Target="PUID" Default="99" Mode="" Description="User ID the app runs as (99 = nobody)." Type="Variable" Display="advanced" Required="false" Mask="false">99</Config>
+  <Config Name="PGID" Target="PGID" Default="100" Mode="" Description="Group ID the app runs as (100 = users)." Type="Variable" Display="advanced" Required="false" Mask="false">100</Config>
+  <Config Name="UMASK" Target="UMASK" Default="0002" Mode="" Description="umask for new files and folders (0002 = group users may write)." Type="Variable" Display="advanced" Required="false" Mask="false">0002</Config>
+</Container>
