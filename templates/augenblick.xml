@@ -9,7 +9,7 @@
   <Privileged>false</Privileged>
   <Support>https://github.com/orohde/Augenblick/issues</Support>
   <Project>https://worldgate.de/en/augenblick-en/</Project>
-  <Overview>Augenblick! is a photo library that works on your existing folders. Folders stay the truth: there is no database of its own beyond a rebuildable index, and everything you change – date, place, description, keywords, albums, names of people – is written into the photo file itself. Timeline, map, folder tree, face recognition (local, no cloud), duplicates, memories, lossless rotating, picture editing that keeps the original, upload from the phone over WebDAV into an inbox, optional AI proposals for descriptions and keywords. Accounts and areas control who sees which top-level folder. Available in German, English, French and Italian.&#xD;
+  <Overview>Augenblick! is a photo library that works on your existing folders. Folders stay the truth: there is no database of its own beyond a rebuildable index, and everything you change – date, place, description, keywords, albums, names of people – is written into the photo file itself. Timeline, map, folder tree, face recognition (local, no cloud), duplicates, memories, lossless rotating, picture editing that keeps the original, upload from the phone over WebDAV into an inbox, optional AI proposals for descriptions and keywords. Accounts and areas control who sees which top-level folder. Available in German, English, French and Italian. Light and dark, with sky blue as its colour and nine more to choose per account – the same look as its sister apps Ordnung!, Wissen! and Funk!.&#xD;
 &#xD;
 First start: point "Photos" at the share that holds your pictures and open the web UI; the first visit (from your home network) creates the administrator account. Each folder directly below "Photos" becomes an area. Everything else (accounts, areas, face recognition, phone upload, AI, language) is set in the app.&#xD;
 &#xD;
@@ -18,6 +18,9 @@ Augenblick! only reads until you set "Read-only" to false. Make a backup of your
   <WebUI>http://[IP]:[PORT:8000]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/orohde/unraid-templates/main/templates/augenblick.xml</TemplateURL>
   <Icon>https://raw.githubusercontent.com/orohde/unraid-templates/main/icons/augenblick.png</Icon>
+  <Screenshot>https://raw.githubusercontent.com/orohde/Augenblick/main/docs/screenshots/en/18-startseite.jpg</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/orohde/Augenblick/main/docs/screenshots/en/01-zeitleiste.jpg</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/orohde/Augenblick/main/docs/screenshots/en/02-einzelansicht.jpg</Screenshot>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>

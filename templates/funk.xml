@@ -9,7 +9,7 @@
   <Privileged>false</Privileged>
   <Support>https://github.com/orohde/Funk/issues</Support>
   <Project>https://github.com/orohde/Funk</Project>
-  <Overview>Funk! listens to your MQTT brokers around the clock, keeps what they say and shows it as a topic tree, as devices and as a live log you can rewind. Devices are recognised from Zigbee2MQTT, Frigate and Tasmota; a watch reports what is offline, low on battery or unusually silent, optionally through ntfy. Several brokers at once with rights per person (none, read, read and send), sending with templates, clearing retained messages, charts for every number, optional AI questions, a REST API and an MCP endpoint. Available in English, German, French and Italian.&#xD;
+  <Overview>Funk! listens to your MQTT brokers around the clock, keeps what they say and shows it as a topic tree, as devices and as a live log you can rewind. Devices are recognised from Zigbee2MQTT, Frigate and Tasmota; a watch reports what is offline, low on battery or unusually silent, optionally through ntfy. Several brokers at once with rights per person (none, read, read and send), sending with templates, clearing retained messages, charts for every number, optional AI questions, a REST API and an MCP endpoint. Available in English, German, French and Italian. Light and dark, with lime as its colour and nine more to choose per account – the same look as its sister apps Ordnung!, Augenblick! and Wissen!.&#xD;
 &#xD;
 First start: open the web UI; the first visit (from your home network) creates the administrator account. Then add your broker under Settings → Broker – a broker user of its own for Funk! is cleanest, it needs to read # and, if you want to send, to write. Alternatively set MQTT URL below; it is taken over once while there is no broker yet.&#xD;
 &#xD;
@@ -18,6 +18,9 @@ The app runs as nobody:users (PUID 99, PGID 100); its data folder is handed over
   <WebUI>http://[IP]:[PORT:8000]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/orohde/unraid-templates/main/templates/funk.xml</TemplateURL>
   <Icon>https://raw.githubusercontent.com/orohde/unraid-templates/main/icons/funk.png</Icon>
+  <Screenshot>https://raw.githubusercontent.com/orohde/Funk/main/docs/screenshots/en/01-topics.jpg</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/orohde/Funk/main/docs/screenshots/en/02-geraete.jpg</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/orohde/Funk/main/docs/screenshots/en/03-live.jpg</Screenshot>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>

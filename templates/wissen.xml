@@ -9,7 +9,7 @@
   <Privileged>false</Privileged>
   <Support>https://github.com/orohde/Wissen/issues</Support>
   <Project>https://github.com/orohde/Wissen</Project>
-  <Overview>Wissen! is a knowledge archive for documentation and manuals that works on your existing folders. Markdown pages and PDFs live side by side: full-text search with OCR, a formatted editor with a switch to plain Markdown, versions and trash, pinned pages, callouts and Mermaid diagrams. Accounts and areas control who sees which top-level folder; a REST API and an MCP endpoint let tools and AI assistants read and write pages. Available in German, English, French and Italian.&#xD;
+  <Overview>Wissen! is a knowledge archive for documentation and manuals that works on your existing folders. Markdown pages and PDFs live side by side: full-text search with OCR, a formatted editor with a switch to plain Markdown, versions and trash, pinned pages, callouts and Mermaid diagrams. Accounts and areas control who sees which top-level folder; a REST API and an MCP endpoint let tools and AI assistants read and write pages. Available in German, English, French and Italian. Light and dark, with lagoon as its colour and nine more to choose per account – the same look as its sister apps Ordnung!, Augenblick! and Funk!.&#xD;
 &#xD;
 First start: point "Pages" at the share that holds your pages and PDFs and open the web UI; the first visit (from your home network) creates the administrator account. Everything else (text recognition, home network, API keys, MCP, AI) is set in the app under Settings.&#xD;
 &#xD;
@@ -18,6 +18,9 @@ The app runs as nobody:users (PUID 99, PGID 100), the usual owner of Unraid shar
   <WebUI>http://[IP]:[PORT:8000]/</WebUI>
   <TemplateURL>https://raw.githubusercontent.com/orohde/unraid-templates/main/templates/wissen.xml</TemplateURL>
   <Icon>https://raw.githubusercontent.com/orohde/unraid-templates/main/icons/wissen.png</Icon>
+  <Screenshot>https://raw.githubusercontent.com/orohde/Wissen/main/docs/screenshots/en/01-start.jpg</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/orohde/Wissen/main/docs/screenshots/en/02-seite.jpg</Screenshot>
+  <Screenshot>https://raw.githubusercontent.com/orohde/Wissen/main/docs/screenshots/en/04-bearbeiten.jpg</Screenshot>
   <ExtraParams/>
   <PostArgs/>
   <CPUset/>
