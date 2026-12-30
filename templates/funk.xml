@@ -1,8 +1,8 @@
 <?xml version="1.0"?>
 <Container version="2">
   <Name>Funk</Name>
-  <Repository>ghcr.io/orohde/funk:latest</Repository>
-  <Registry>https://github.com/orohde/Funk/pkgs/container/funk</Registry>
+  <Repository>pyrphoros66/funk:latest</Repository>
+  <Registry>https://hub.docker.com/r/pyrphoros66/funk</Registry>
   <Network>bridge</Network>
   <MyIP/>
   <Shell>sh</Shell>

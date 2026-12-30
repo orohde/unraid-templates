@@ -4,11 +4,11 @@
 
 | App | What it does | Image | Support |
 |---|---|---|---|
-| **[Ordnung!](https://github.com/orohde/Ordnung)** | Document archive on your existing folders: full-text search, OCR, inbox for scans, rules learnt from your folder structure, PDF editor, areas and accounts | `ghcr.io/orohde/ordnung` | [Issues](https://github.com/orohde/Ordnung/issues) |
-| **[Augenblick!](https://github.com/orohde/Augenblick)** | Photo library on your existing folders: timeline, map, local face recognition, duplicates, memories, lossless rotating, phone upload into an inbox; changes are written into the photo files | `ghcr.io/orohde/augenblick` | [Issues](https://github.com/orohde/Augenblick/issues) |
-| **[Wissen!](https://github.com/orohde/Wissen)** | Knowledge archive for documentation and manuals on your existing folders: Markdown pages and PDFs, full-text search with OCR, formatted editor, versions, Mermaid diagrams, REST API and MCP | `ghcr.io/orohde/wissen` | [Issues](https://github.com/orohde/Wissen/issues) |
-| **[Funk!](https://github.com/orohde/Funk)** | MQTT listener for the smart home: topic tree, devices from Zigbee2MQTT, Frigate and Tasmota with a watch for offline, battery and silence, a live log you can rewind, sending with templates | `ghcr.io/orohde/funk` | [Issues](https://github.com/orohde/Funk/issues) |
-| **[CutStock](https://cutstock.app)** | Cut optimisation for bars and panels with stock management, cut plans and labels | `ghcr.io/orohde/cutstock` | [Issues](https://github.com/orohde/CutStock/issues) |
+| **[Ordnung!](https://github.com/orohde/Ordnung)** | Document archive on your existing folders: full-text search, OCR, inbox for scans, rules learnt from your folder structure, PDF editor, areas and accounts | `pyrphoros66/ordnung` | [Issues](https://github.com/orohde/Ordnung/issues) |
+| **[Augenblick!](https://github.com/orohde/Augenblick)** | Photo library on your existing folders: timeline, map, local face recognition, duplicates, memories, lossless rotating, phone upload into an inbox; changes are written into the photo files | `pyrphoros66/augenblick` | [Issues](https://github.com/orohde/Augenblick/issues) |
+| **[Wissen!](https://github.com/orohde/Wissen)** | Knowledge archive for documentation and manuals on your existing folders: Markdown pages and PDFs, full-text search with OCR, formatted editor, versions, Mermaid diagrams, REST API and MCP | `pyrphoros66/wissen` | [Issues](https://github.com/orohde/Wissen/issues) |
+| **[Funk!](https://github.com/orohde/Funk)** | MQTT listener for the smart home: topic tree, devices from Zigbee2MQTT, Frigate and Tasmota with a watch for offline, battery and silence, a live log you can rewind, sending with templates | `pyrphoros66/funk` | [Issues](https://github.com/orohde/Funk/issues) |
+| **[CutStock](https://cutstock.app)** | Cut optimisation for bars and panels with stock management, cut plans and labels | `pyrphoros66/cutstock` | [Issues](https://github.com/orohde/CutStock/issues) |
 
 ## Install
 

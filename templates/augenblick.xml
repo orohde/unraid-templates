@@ -1,8 +1,8 @@
 <?xml version="1.0"?>
 <Container version="2">
   <Name>Augenblick</Name>
-  <Repository>ghcr.io/orohde/augenblick:latest</Repository>
-  <Registry>https://github.com/orohde/Augenblick/pkgs/container/augenblick</Registry>
+  <Repository>pyrphoros66/augenblick:latest</Repository>
+  <Registry>https://hub.docker.com/r/pyrphoros66/augenblick</Registry>
   <Network>bridge</Network>
   <MyIP/>
   <Shell>sh</Shell>

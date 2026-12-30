@@ -1,8 +1,8 @@
 <?xml version="1.0"?>
 <Container version="2">
   <Name>Ordnung</Name>
-  <Repository>ghcr.io/orohde/ordnung:latest</Repository>
-  <Registry>https://github.com/orohde/Ordnung/pkgs/container/ordnung</Registry>
+  <Repository>pyrphoros66/ordnung:latest</Repository>
+  <Registry>https://hub.docker.com/r/pyrphoros66/ordnung</Registry>
   <Network>bridge</Network>
   <MyIP/>
   <Shell>sh</Shell>
